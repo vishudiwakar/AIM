@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+    
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIM</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+   
+<!-- <script> if (localStorage.getItem("isLoggedIn") !== "true") {
+        window.location.href = "login.html";
+    }
+</script> -->
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+<body>
+
+    <!-- Logo area -->
+    <div id="vishu">
+         <h3>AIM</h3>
+        <div id="ben"></div> 
+  </div>   
+    <!-- Sidebar -->
+    <div id="a">
+       
+<button onclick="showPage('home')">
+  <i class="fa-solid fa-house"></i> Home
+</button>
+
+<br>
+
+  <button onclick="showPage('dashboard')">
+        <i class="fa-solid fa-gauge"></i> Dashboard
+    </button>
+
+    <button onclick="showPage('leads')">
+        <i class="fa-solid fa-users"></i> Leads
+    </button>
+
+    <button onclick="showPage('client')">
+        <i class="fa-solid fa-user-tie"></i> Client
+    </button>
+
+    <button onclick="showPage('hr')">
+        <i class="fa-solid fa-people-group"></i> HR
+    </button>
+
+    <button onclick="showPage('work')">
+        <i class="fa-solid fa-briefcase"></i> Work
+    </button>
+
+    <button onclick="showPage('orders')">
+        <i class="fa-solid fa-cart-shopping"></i> Orders
+    </button>
+
+    <button onclick="showPage('ticket')">
+        <i class="fa-solid fa-ticket"></i> Ticket
+    </button>
+
+    <button onclick="showPage('notice')">
+        <i class="fa-solid fa-bell"></i> Noticeboard
+    </button>
+
+    <button onclick="showPage('report')">
+        <i class="fa-solid fa-chart-line"></i> Report
+    </button>
+
+    <button onclick="showPage('settings')">
+        <i class="fa-solid fa-gear"></i> Settings
+    </button>
+</div>
+    </div>
+   
+
+    <!-- Logout -->
+    <div id="calssA">
+       <button id="Log" onclick="logout()">Log Out</button>
+    </div>
+
+
+    <!-- Right content area -->
+    <div id =navbar> <h3>Deshbord</h3><div>
+    <div id="content"></div>
+
+    <script src="Script.js"></script>
+</body>
+</html>

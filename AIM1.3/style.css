@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Logo */
+#vishu {
+    margin: 10px;
+    margin-left: 0%;
+    margin-top: 0%;
+    margin-bottom: 0%;
+   padding: 0%;
+    height: 80px;
+    width: 200px;
+    color:whitesmoke;
+    background-color: #28313c;
+    background-size: cover;
+   
+    
+}
+/** ben **/
+#ben{margin: 10px;
+    padding: 10px;
+    height: 50px;
+    width: 50px;
+    background-image: url(Aim.png);
+     background-size: cover;
+
+}
+
+/* Sidebar */
+#a {
+    margin: 10px;
+    margin-left: 0%;
+    padding: 10px;
+    margin-bottom: 0%;
+    margin-top: 0%;
+    height: 400px;
+    width: 200px;
+   border:  2px solid #252d37 ;
+    overflow-y: auto; /* up-down scrool bar */
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+    background-color: #28313c;
+}
+
+/* Buttons */
+button {
+    width: 150px;
+    height: 60px;
+    margin-bottom: 8px;
+    background-color:#28313c;
+    color:whitesmoke;
+    border: 2px solid black;
+    border-radius: 10px;
+     cursor: pointer;
+   
+}
+
+button:hover {
+    background-color: rgb(0, 166, 255);
+    color: white;
+}
+
+/* Logout */
+#calssA {
+    margin: 10px;
+    margin-left: 0%;
+    padding: 10px;
+    margin-top: 0%;
+    width: 200px;
+    color: #28313c;
+    background-color: #28313c;
+}
+
+#Log:hover {
+    background-color: orangered;
+    color: #28313c;
+}
+
+/* Right content area */
+#content {
+    position: absolute;
+    top: 20px;
+    left: 0%;
+    right: 10px;
+    bottom: 10px;
+    padding: 20px;
+    padding-top: 70px;
+    padding-left: 0%;
+
+    
+}
+/* navbar  */
+ #navbar{
+    position: absolute;
+    top: 0%;
+    left: 200px;
+    right: 2px;
+    bottom: 0%;
+     height: 80px ;
+    padding: 20px;
+     width:inherit;
+    border: 2px solid   whitesmoke ;
+} 
+
+
